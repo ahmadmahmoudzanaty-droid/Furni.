@@ -1,0 +1,71 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.custom-navbar {
+    background: #3b5d50;
+    padding: 20px 0;
+}
+
+.custom-navbar .nav-link {
+    color: white;
+    opacity: .7;
+    transition: .3s;
+}
+
+.custom-navbar .nav-link:hover,
+.custom-navbar .active {
+    opacity: 1;
+}
+
+.hero {
+    background: #3b5d50;
+    color: white;
+    padding: 100px 0;
+}
+
+.hero h1 span {
+    color: #dce5e4;
+}
+
+.product -section {
+    padding: 7rem 0;
+}
+
+.product -item {
+    text-align: center;
+    position: relative;
+    padding-bottom: 50px;
+}
+
+.product -item:hover img {
+    transform: translateY(-20px);
+
+}
+
+.icon -cross {
+    width: 35px;
+    height: 35px;
+    background: #2f2f2f;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+
+}
+
+.why-section {
+    padding: 80px 0;
+    background: #f8f9fa;
+}
+
+.testimonial-section {
+    padding: 80px 0;
+    background: #e6ebe8;
+}
+
+.footer-section {
+    padding: 60px 0;
+    background: #f8f9fa;
+}
